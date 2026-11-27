@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sudoku Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="logo"><span>9</span>Sudoku Lab</div><button id="theme" aria-label="Toggle theme">◐</button></header>
+<main><div class="boardwrap"><div id="board" class="board"></div><div id="pad" class="pad"></div></div>
+<aside><div class="card"><h2>New puzzle</h2><div class="row"><select id="lvl"><option>easy</option><option selected>medium</option><option>hard</option></select><input id="seed" type="number" value="2024" aria-label="Seed"></div><button id="new" class="go">Generate</button></div>
+<div class="card"><h2>Tools</h2><div class="row"><button id="hint">Hint</button><button id="check">Check</button><button id="solve">Solve</button></div><div id="msg" class="msg"></div></div>
+<div class="card"><h2>Notes</h2><p class="small">Every puzzle has exactly one solution. The seed makes a puzzle repeatable, so a friend can get the same one.</p></div></aside></main>
+<script type="module" src="app.js"></script></body></html>

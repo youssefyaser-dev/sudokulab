@@ -1,0 +1,1 @@
+{ "name": "sudokulab", "version": "1.0.0", "description": "Sudoku generator and solver: unique-solution puzzles from a seed, three levels, logical hints and a playable board.", "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8801" }, "license": "MIT" }
